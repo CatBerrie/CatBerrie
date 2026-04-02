@@ -1,8 +1,8 @@
 <!-- 🌸 Aesthetic Header -->
-<h1 align="center">🌸 Hey, I'm Arpita Firoz (CatBerrie) 🐾💻</h1>
+<h1 align="center">🍀 Hey, I'm Arpita Firoz (CatBerrie) 🐾💻</h1>
 
 <p align="center">
-✨ First-year CSE Student | AI • ML • Quantum Computing ✨
+❄️ First-year CSE Student | AI • ML • Quantum Computing 🍄
 </p>
 
 <!-- Typing Animation -->
@@ -32,7 +32,7 @@
 ## 🧠 Learning Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,python,git,github" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,git,github,vscode,linux" />
 </p>
 
 ---
@@ -64,6 +64,17 @@
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
 </p>
 
+---
+## 🚀 Currently Learning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-Strengthening-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/C++-Practicing-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Python-Building-yellow?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Git-Improving-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DSA-Learning-critical?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Competitive%20Programming-Exploring-purple?style=for-the-badge"/>
+</p>
 ---
 
 ## 🌷 Little Fun Zone
