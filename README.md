@@ -1,16 +1,84 @@
-## Hi there 👋
+<!-- 🌸 Aesthetic Header -->
+<h1 align="center">🌸 Hey, I'm Arpita Firoz (CatBerrie) 🐾💻</h1>
 
-<!--
-**CatBerrie/CatBerrie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+✨ First-year CSE Student | AI • ML • Quantum Computing ✨
+</p>
 
-Here are some ideas to get you started:
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Learning+C+%26+Python;Building+Beginner+Projects;Exploring+AI+%26+Quantum+World;Turning+Logic+into+Creative+Code&center=true&width=500&height=45">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💫 About Me
+
+🌸 I'm a first-year Computer Science student at **Daffodil International University**  
+🌱 Passionate about **Artificial Intelligence, Machine Learning & Quantum Computing**  
+💭 I love turning logic into small, creative “code stories”  
+
+---
+
+## 🚀 What I'm Doing
+
+- 🔐 Building projects like **Password Strength Checker**  
+- ⏳ Creating useful tools like **Time Converters**  
+- 🐾 Practicing clean logic without shortcuts  
+- 🌱 Growing consistently, one project at a time  
+
+---
+
+## 🧠 Learning Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,git,github" />
+</p>
+
+---
+
+## 🎯 My Approach
+
+✨ Learn deeply, not quickly  
+✨ Keep code simple, readable & meaningful  
+✨ Add creativity even to small projects  
+✨ Build → break → fix → grow  
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=CatBerrie&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CatBerrie&theme=tokyonight" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+## 🌷 Little Fun Zone
+
+🐾 CatBerrie energy in every project  
+🎨 Mixing logic with creativity  
+🌌 Dreaming of building intelligent systems someday  
+
+---
+
+## 🌍 Vision
+
+From simple scripts → real-world intelligent systems  
+From curiosity → contribution  
+
+---
+
+<p align="center">✨ Thanks for visiting my coding universe 🐾💫</p>
