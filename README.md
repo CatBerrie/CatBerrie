@@ -75,9 +75,9 @@ First-year CSE Student | AI • ML • Quantum Computing
   <img src="https://img.shields.io/badge/DSA-Learning-critical?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Competitive%20Programming-Exploring-purple?style=for-the-badge"/>
 </p>
----
 
-## 🌍 Vision
+
+## Vision
 
 From simple scripts → real-world intelligent systems  
 From curiosity → contribution  
