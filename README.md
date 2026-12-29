@@ -1,8 +1,7 @@
-<!-- 🌸 Aesthetic Header -->
-<h1 align="center">🍀 Hey, I'm Arpita Firoz (CatBerrie) 🐾💻</h1>
+<h1 align="center"> Hii, I'm Arpita Firoz  </h1>
 
 <p align="center">
-❄️ First-year CSE Student | AI • ML • Quantum Computing 🍄
+First-year CSE Student | AI • ML • Quantum Computing 
 </p>
 
 <!-- Typing Animation -->
@@ -12,20 +11,21 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
-🌸 I'm a first-year Computer Science student at **Daffodil International University**  
-🌱 Passionate about **Artificial Intelligence, Machine Learning & Quantum Computing**  
+ I'm a first-year Computer Science student at **Daffodil International University**  
+ Passionate about **Artificial Intelligence, Machine Learning & Quantum Computing**  
 💭 I love turning logic into small, creative “code stories”  
 
 ---
 
-## 🚀 What I'm Doing
+## What I'm Currently Doing
 
-- 🔐 Building projects like **Password Strength Checker**  
-- ⏳ Creating useful tools like **Time Converters**  
-- 🐾 Practicing clean logic without shortcuts  
-- 🌱 Growing consistently, one project at a time  
+- Exploring **academic research, scientific writing, and AI/ML**.
+- Developing **Pixel Poetry** — where technology meets nature photography.
+- Building an **Airline Management System** using C.
+- Strengthening my expertise in **Data Structures, Algorithms, and Problem-Solving**.
+- Exploring **Robotics** and actively engaging in technical communities.
 
 ---
 
@@ -37,12 +37,12 @@
 
 ---
 
-## 🎯 My Approach
+## 🐙 My Approach
 
-✨ Learn deeply, not quickly  
-✨ Keep code simple, readable & meaningful  
-✨ Add creativity even to small projects  
-✨ Build → break → fix → grow  
+ Learn deeply, not quickly  
+ Keep code simple, readable & meaningful  
+ Add creativity even to small projects  
+ Build → break → fix → grow  
 
 ---
 
@@ -77,19 +77,13 @@
 </p>
 ---
 
-## 🌷 Little Fun Zone
-
-🐾 CatBerrie energy in every project  
-🎨 Mixing logic with creativity  
-🌌 Dreaming of building intelligent systems someday  
-
----
-
 ## 🌍 Vision
 
 From simple scripts → real-world intelligent systems  
 From curiosity → contribution  
+Mixing logic with creativity  
+Dreaming of building intelligent systems someday  
 
 ---
 
-<p align="center">✨ Thanks for visiting my coding universe 🐾💫</p>
+<p align="center"> Thanks for visiting my coding universe 💫</p>
